@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mo (موو) — Copywriter, Cinematographer & Video Editor</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Fraunces (Editorial Serif), Tajawal (Crisp Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F7F4EF',
+            sand: '#EFEAE2',
+            'sand-dark': '#E4DDD2',
+            teal: {
+              DEFAULT: '#2F636B',
+              light: '#3E7B84',
+              soft: '#E4EFF0'
+            },
+            rust: {
+              DEFAULT: '#B85D3B',
+              light: '#CE6F4B',
+              soft: '#F5E7E1'
+            },
+            amberwarm: '#F29538',
+            ink: '#1E293B',
+            muted: '#5A6577'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Fraunces"', 'serif'],
+            arabic: ['"Tajawal"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base warm paper feel */
+    body {
+      background-color: #F7F4EF;
+      color: #1E293B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle grain overlay for organic warmth */
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.025;
+      background-image: radial-gradient(#1E293B 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
+    }
+
+    /* Smooth reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle piano key hover effect */
+    .piano-key {
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+    .piano-key:hover {
+      transform: translateY(2px);
+    }
+    .piano-key:active {
+      transform: translateY(4px);
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink selection:bg-teal/20 selection:text-teal">
+  <!-- Subtle editorial grain texture -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-sand-dark/60">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-full bg-teal text-cream flex items-center justify-center font-serif italic text-lg shadow-sm group-hover:bg-rust transition-colors">M</span>
+        <div class="leading-tight">
+          <span class="font-serif text-lg font-semibold tracking-tight block">Mo</span>
+          <span class="font-arabic text-xs text-muted block -mt-1">موو • بغداد</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#about" class="hover:text-teal transition-colors">About</a>
+        <a href="#craft" class="hover:text-teal transition-colors">Craft</a>
+        <a href="#clients" class="hover:text-teal transition-colors">Brands & Creators</a>
+        <a href="#work" class="hover:text-teal transition-colors">Selected Work</a>
+      </nav>
+
+      <a href="#contact" class="px-4 py-2 rounded-full bg-ink text-cream text-xs sm:text-sm font-medium hover:bg-teal transition-colors shadow-sm">
+        Let's Collaborate
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-5 sm:px-8">
+
+    <!-- 1. HERO SECTION -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Left Editorial Copy -->
+      <div class="lg:col-span-7 space-y-6 reveal">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand border border-sand-dark text-xs font-medium text-teal">
+          <span class="w-2 h-2 rounded-full bg-amberwarm animate-pulse"></span>
+          <span>Baghdad, Iraq • Available for Brands & Creators</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight leading-[1.1] text-ink">
+          Words that <span class="italic text-teal">move.</span><br />
+          Frames that <span class="italic text-rust">stay.</span>
+        </h1>
+
+        <p dir="rtl" class="font-arabic text-lg sm:text-xl text-teal font-medium leading-relaxed text-right lg:text-left">
+          كاتب محتوى، مصور سينمائي، وصانع قصص بصرية.
+        </p>
+
+        <p class="text-muted text-base sm:text-lg leading-relaxed max-w-xl">
+          I'm <strong class="text-ink font-semibold">Mo (موو)</strong> — a storyteller working at the intersection of
+          <span class="text-ink font-medium underline decoration-rust/40 decoration-2 underline-offset-4">copywriting</span>,
+          <span class="text-ink font-medium underline decoration-teal/40 decoration-2 underline-offset-4">cinematography</span>,
+          and rhythmic video editing. Co-running <span class="font-semibold text-ink">Wagon Agency (واكن)</span>.
+        </p>
+
+        <!-- Role Pills -->
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="px-3 py-1.5 rounded-full bg-teal-soft text-teal text-xs font-semibold">Copywriter & Scriptwriter</span>
+          <span class="px-3 py-1.5 rounded-full bg-rust-soft text-rust text-xs font-semibold">Cinematographer & Reels</span>
+          <span class="px-3 py-1.5 rounded-full bg-sand text-ink text-xs font-medium border border-sand-dark">Video Editor</span>
+          <span class="px-3 py-1.5 rounded-full bg-sand text-ink text-xs font-medium border border-sand-dark">Pianist 🎹</span>
+          <span class="px-3 py-1.5 rounded-full bg-amberwarm/15 text-[#A85A0E] text-xs font-semibold">English B2</span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-3">
+          <a href="#work" class="px-6 py-3 rounded-full bg-teal text-cream text-sm font-semibold hover:bg-teal-light transition-all shadow-sm hover:shadow">
+            View Selected Work
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-full bg-sand text-ink border border-sand-dark text-sm font-semibold hover:border-rust hover:text-rust transition-all">
+            Let's Collaborate
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Editorial Gear & Workflow Card -->
+      <div class="lg:col-span-5 reveal">
+        <div class="bg-sand rounded-3xl p-6 sm:p-7 border border-sand-dark shadow-sm relative overflow-hidden">
+          <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-teal/10 blur-2xl"></div>
+          <div class="absolute -bottom-10 -left-10 w-32 h-32 rounded-full bg-amberwarm/15 blur-2xl"></div>
+
+          <div class="relative space-y-5">
+            <div class="flex items-center justify-between border-b border-sand-dark/80 pb-4">
+              <div>
+                <p class="text-[11px] uppercase tracking-widest text-muted font-semibold">Creative Workflow</p>
+                <h2 class="font-serif text-xl font-medium mt-0.5">Script → Shoot → Cut</h2>
+              </div>
+              <span class="font-arabic text-xs font-bold px-2.5 py-1 rounded-full bg-cream text-rust border border-sand-dark">من الفكرة للشاشة</span>
+            </div>
+
+            <!-- Focus Breakdown -->
+            <div class="space-y-3">
+              <div class="bg-cream/90 rounded-2xl p-4 border border-sand-dark/60 flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-rust-soft text-rust flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-semibold text-ink">Story & Copywriting First</h3>
+                  <p class="text-xs text-muted mt-0.5 leading-relaxed">Hooks, Reels scripts, TVC concepts, and brand voice in Arabic & English (B2).</p>
+                </div>
+              </div>
+
+              <div class="bg-cream/90 rounded-2xl p-4 border border-sand-dark/60 flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-teal-soft text-teal flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-semibold text-ink">Cinema-Grade Capture</h3>
+                  <p class="text-xs text-muted mt-0.5 leading-relaxed">Sony FX3 & a7 IV • S-Log3 • GM 24-70mm for clean commercial & lifestyle Reels.</p>
+                </div>
+              </div>
+
+              <div class="bg-cream/90 rounded-2xl p-4 border border-sand-dark/60 flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-amberwarm/15 text-[#A85A0E] flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-sm font-semibold text-ink">Post-Production & Rhythm</h3>
+                  <p class="text-xs text-muted mt-0.5 leading-relaxed">Premiere Pro • DaVinci Resolve • After Effects — paced with a pianist's ear.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gear Tags -->
+            <div class="pt-2 flex flex-wrap gap-1.5 text-[11px] font-medium text-muted">
+              <span class="px-2.5 py-1 rounded-md bg-cream border border-sand-dark">Sony FX3</span>
+              <span class="px-2.5 py-1 rounded-md bg-cream border border-sand-dark">Sony a7 IV</span>
+              <span class="px-2.5 py-1 rounded-md bg-cream border border-sand-dark">S-Log3</span>
+              <span class="px-2.5 py-1 rounded-md bg-cream border border-sand-dark">GM 24-70mm</span>
+              <span class="px-2.5 py-1 rounded-md bg-cream border border-sand-dark">DaVinci Resolve</span>
+              <span class="px-2.5 py-1 rounded-md bg-cream border border-sand-dark">Premiere Pro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (Mo + Rhythm & Piano Touch) -->
+    <section id="about" class="py-16 border-t border-sand-dark/70 reveal">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <p class="text-xs uppercase tracking-widest text-rust font-semibold mb-2">About Me • عن موو</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium leading-tight">
+            Where storytelling meets cinema and <span class="italic text-teal">rhythm.</span>
+          </h2>
+        </div>
+
+        <div class="lg:col-span-7 space-y-5">
+          <p class="text-muted text-base leading-relaxed">
+            I believe great visuals fall flat without the right words — and great scripts lose their magic without intentional framing and pacing. Working from Baghdad, I help real estate brands, travel agencies, barbershops, and language educators turn ideas into memorable content that people actually finish watching.
+          </p>
+          <p dir="rtl" class="font-arabic text-base text-ink/85 bg-sand/70 border-r-4 border-teal rounded-l-xl p-4 leading-relaxed">
+            كوني عازف بيانو يساعدني بشكل مباشر بالمونتاج وكتابة السكريبت؛ أحس بالإيقاع والتوقيت الصح لكل جملة، لكل قطع بصري، ولكل لحظة صمت داخل الفيديو.
+          </p>
+
+          <!-- Stats Row -->
+          <div class="grid grid-cols-3 gap-4 pt-2">
+            <div class="bg-sand rounded-2xl p-4 border border-sand-dark/70">
+              <p class="font-serif text-2xl font-semibold text-teal">Wagon</p>
+              <p class="text-xs text-muted mt-0.5">Co-run Agency <span class="font-arabic">(واكن)</span></p>
+            </div>
+            <div class="bg-sand rounded-2xl p-4 border border-sand-dark/70">
+              <p class="font-serif text-2xl font-semibold text-rust">B2</p>
+              <p class="text-xs text-muted mt-0.5">English Fluency</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-4 border border-sand-dark/70">
+              <p class="font-serif text-2xl font-semibold text-ink">Baghdad</p>
+              <p class="text-xs text-muted mt-0.5">Available On-site & Remote</p>
+            </div>
+          </div>
+
+          <!-- Interactive Minimal Rhythm & Sound Piano Touch -->
+          <div class="bg-cream rounded-2xl p-4 border border-sand-dark flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-semibold text-ink flex items-center gap-1.5">
+                <span>🎹 Rhythm & Sound</span>
+                <span class="font-arabic text-muted font-normal">(إيقاع البيانو والمونتاج)</span>
+              </p>
+              <p class="text-xs text-muted mt-0.5">Tap a key to hear a soft chord tone — the same calm pacing I bring to my edits.</p>
+            </div>
+            <div class="flex items-end gap-1 shrink-0" aria-label="Mini interactive piano">
+              <button type="button" data-note="261.63" class="piano-key w-9 h-12 rounded-md bg-white border border-sand-dark shadow-sm hover:bg-teal-soft text-[10px] font-medium text-muted flex items-end justify-center pb-1">C</button>
+              <button type="button" data-note="293.66" class="piano-key w-9 h-12 rounded-md bg-white border border-sand-dark shadow-sm hover:bg-teal-soft text-[10px] font-medium text-muted flex items-end justify-center pb-1">D</button>
+              <button type="button" data-note="329.63" class="piano-key w-9 h-12 rounded-md bg-white border border-sand-dark shadow-sm hover:bg-rust-soft text-[10px] font-medium text-muted flex items-end justify-center pb-1">E</button>
+              <button type="button" data-note="392.00" class="piano-key w-9 h-12 rounded-md bg-white border border-sand-dark shadow-sm hover:bg-teal-soft text-[10px] font-medium text-muted flex items-end justify-center pb-1">G</button>
+              <button type="button" data-note="440.00" class="piano-key w-9 h-12 rounded-md bg-white border border-sand-dark shadow-sm hover:bg-amberwarm/20 text-[10px] font-medium text-muted flex items-end justify-center pb-1">A</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CORE SERVICES / CRAFT -->
+    <section id="craft" class="py-16 border-t border-sand-dark/70 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-teal font-semibold mb-2">Core Craft • التخصصات الأساسية</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium">What I bring to the table.</h2>
+        </div>
+        <p class="text-sm text-muted max-w-sm">Heavy focus on writing words that convert and shooting frames that feel human and cinematic.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Service 1: Copywriting (Primary Highlight) -->
+        <article class="bg-sand rounded-3xl p-7 border-2 border-rust/25 hover:border-rust/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl bg-rust text-cream flex items-center justify-center font-serif text-lg">01</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rust-soft text-rust">Core Focus</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium mb-1">Copywriting & Scriptwriting</h3>
+            <p dir="rtl" class="font-arabic text-sm font-bold text-rust mb-4">كتابة المحتوى والسكريبت</p>
+            <ul class="space-y-2.5 text-sm text-muted">
+              <li class="flex items-start gap-2"><span class="text-rust mt-1">•</span> High-retention Reels & TikTok hooks</li>
+              <li class="flex items-start gap-2"><span class="text-rust mt-1">•</span> Commercial TVC & campaign scripts</li>
+              <li class="flex items-start gap-2"><span class="text-rust mt-1">•</span> Brand storytelling & tone of voice</li>
+              <li class="flex items-start gap-2"><span class="text-rust mt-1">•</span> Bilingual copy (Arabic & English B2)</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Service 2: Cinematography (Primary Highlight) -->
+        <article class="bg-sand rounded-3xl p-7 border-2 border-teal/25 hover:border-teal/50 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl bg-teal text-cream flex items-center justify-center font-serif text-lg">02</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-teal-soft text-teal">Core Focus</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium mb-1">Cinematography & Reels</h3>
+            <p dir="rtl" class="font-arabic text-sm font-bold text-teal mb-4">التصوير السينمائي والريلز</p>
+            <ul class="space-y-2.5 text-sm text-muted">
+              <li class="flex items-start gap-2"><span class="text-teal mt-1">•</span> S-Log3 shoots on Sony FX3 & a7 IV</li>
+              <li class="flex items-start gap-2"><span class="text-teal mt-1">•</span> Intentional lighting & framing</li>
+              <li class="flex items-start gap-2"><span class="text-teal mt-1">•</span> Dynamic vertical Reels & commercial ads</li>
+              <li class="flex items-start gap-2"><span class="text-teal mt-1">•</span> Real estate, travel & creator sessions</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Service 3: Video Editing -->
+        <article class="bg-sand rounded-3xl p-7 border border-sand-dark hover:border-ink/30 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl bg-ink text-cream flex items-center justify-center font-serif text-lg">03</span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-cream text-muted border border-sand-dark">Post-Production</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium mb-1">Cinematic Editing & Rhythm</h3>
+            <p dir="rtl" class="font-arabic text-sm font-bold text-ink/80 mb-4">المونتاج السينمائي</p>
+            <ul class="space-y-2.5 text-sm text-muted">
+              <li class="flex items-start gap-2"><span class="text-amberwarm mt-1">•</span> Color grading in DaVinci Resolve</li>
+              <li class="flex items-start gap-2"><span class="text-amberwarm mt-1">•</span> Story pacing & sound design (Premiere)</li>
+              <li class="flex items-start gap-2"><span class="text-amberwarm mt-1">•</span> Clean motion accents (After Effects)</li>
+              <li class="flex items-start gap-2"><span class="text-amberwarm mt-1">•</span> Musical timing inspired by piano</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. TRUSTED BY / BRANDS & CREATORS LOGOS -->
+    <section id="clients" class="py-16 border-t border-sand-dark/70 reveal">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-xs uppercase tracking-widest text-teal font-semibold mb-2">Brands & Collaborations • أماكن اشتغلت وياهم</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-medium">Trusted by brands & creators.</h2>
+      </div>
+
+      <!-- Brand Logo Cards Grid (Styled cleanly based on uploaded logos) -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <!-- Ibram Real Estate -->
+        <div class="bg-[#0D3251] text-white rounded-2xl p-5 flex flex-col items-center justify-center min-h-[120px] shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="flex items-center gap-1.5">
+            <span class="font-sans font-bold text-sm tracking-wide">IBRAM</span>
+            <span class="w-px h-5 bg-white/40"></span>
+            <span class="font-arabic font-bold text-sm">إبرام</span>
+          </div>
+          <span class="text-[10px] text-white/70 mt-1">Real Estate • العقارية</span>
+        </div>
+
+        <!-- Wagon Agency -->
+        <div class="bg-white border border-amberwarm/30 rounded-2xl p-5 flex flex-col items-center justify-center min-h-[120px] shadow-sm hover:-translate-y-1 transition-transform relative">
+          <span class="absolute top-2 right-2 text-[9px] font-bold px-2 py-0.5 rounded-full bg-amberwarm/15 text-[#A85A0E]">Co-run</span>
+          <span class="font-arabic text-xl font-extrabold text-[#F29538] leading-none">واكن</span>
+          <span class="font-serif text-sm font-semibold text-[#F29538] mt-0.5">Wagon</span>
+        </div>
+
+        <!-- Sifr Barbershop -->
+        <div class="bg-[#0B0B0B] text-white rounded-2xl p-5 flex flex-col items-center justify-center min-h-[120px] shadow-sm hover:-translate-y-1 transition-transform">
+          <div class="bg-[#9E5238] px-4 py-1.5 rounded-sm border border-[#9E5238]">
+            <span class="font-arabic font-extrabold text-base text-black">صفر</span>
+          </div>
+          <span class="text-[10px] text-white/60 mt-2">Sifr Barbershop</span>
+        </div>
+
+        <!-- Hattan Travel -->
+        <div class="bg-[#346872] text-[#E6DDD1] rounded-2xl p-5 flex flex-col items-center justify-center min-h-[120px] shadow-sm hover:-translate-y-1 transition-transform">
+          <span class="font-arabic text-lg font-bold leading-none">هتان</span>
+          <span class="font-serif text-base tracking-wide mt-0.5">Hattan</span>
+          <span class="text-[9px] text-[#E6DDD1]/75 mt-1">Travel Agency</span>
+        </div>
+
+        <!-- Spanglish -->
+        <div class="bg-[#A8201F] text-white rounded-2xl p-5 flex flex-col items-center justify-center min-h-[120px] shadow-sm hover:-translate-y-1 transition-transform">
+          <span class="font-sans font-extrabold text-sm tracking-tight">SPANGLISH</span>
+          <div class="w-12 h-0.5 bg-white mt-1 rounded-full"></div>
+          <span class="text-[9px] text-white/80 mt-1.5">Language Brand</span>
+        </div>
+
+        <!-- Minimalist Geometric Monogram Client -->
+        <div class="bg-[#1F2544] text-white rounded-2xl p-5 flex flex-col items-center justify-center min-h-[120px] shadow-sm hover:-translate-y-1 transition-transform">
+          <svg class="w-10 h-10 text-[#E5E7EB]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square">
+            <path d="M12 52V12h40v40H26V26h12v14"/>
+            <path d="M20 52V20h24v24H32"/>
+          </svg>
+          <span class="text-[9px] text-white/60 mt-2">Brand Partner</span>
+        </div>
+      </div>
+
+      <!-- Content Creators Sub-Row -->
+      <div class="mt-8 bg-sand/70 rounded-3xl p-6 border border-sand-dark/80">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <h3 class="font-serif text-lg font-medium text-ink">Content Creators Collaborations</h3>
+          <span dir="rtl" class="font-arabic text-xs font-bold text-teal">شراكات مع صناع المحتوى</span>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="bg-cream rounded-2xl p-4 border border-sand-dark flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-rust-soft text-rust flex items-center justify-center font-arabic font-bold text-sm shrink-0">ص</div>
+            <div>
+              <p class="font-semibold text-sm text-ink">Safa Yousef <span class="font-arabic font-medium text-muted text-xs">• صفا يوسف</span></p>
+              <p class="text-xs text-muted">Spanish Language Coach <span class="font-arabic">• مدربة لغة إسبانية</span></p>
+            </div>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-4 border border-sand-dark flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-teal-soft text-teal flex items-center justify-center font-arabic font-bold text-sm shrink-0">ز</div>
+            <div>
+              <p class="font-semibold text-sm text-ink">Zahraa Firas <span class="font-arabic font-medium text-muted text-xs">• زهراء فراس</span></p>
+              <p class="text-xs text-muted">Content Creator <span class="font-arabic">• صانعة محتوى</span></p>
+            </div>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-4 border border-sand-dark flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-full bg-amberwarm/15 text-[#A85A0E] flex items-center justify-center font-arabic font-bold text-sm shrink-0">ا</div>
+            <div>
+              <p class="font-semibold text-sm text-ink">Eman Reda <span class="font-arabic font-medium text-muted text-xs">• ايمان رضا</span></p>
+              <p class="text-xs text-muted">Turkish Language Coach <span class="font-arabic">• مدربة لغة تركية</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SELECTED WORK / PORTFOLIO SHOWCASE -->
+    <section id="work" class="py-16 border-t border-sand-dark/70 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+        <div>
+          <p class="text-xs uppercase tracking-widest text-rust font-semibold mb-2">Selected Work • مختارات من الأعمال</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium">Stories built to be felt.</h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div id="filter-tabs" class="flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-ink text-cream transition-all">All</button>
+          <button data-filter="copywriting" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand text-muted hover:text-ink border border-sand-dark transition-all">Copywriting & Scripts</button>
+          <button data-filter="cinematography" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand text-muted hover:text-ink border border-sand-dark transition-all">Cinematography & Reels</button>
+          <button data-filter="editing" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand text-muted hover:text-ink border border-sand-dark transition-all">Video Editing</button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS for clean modal data binding -->
+      </div>
+    </section>
+
+    <!-- 6. CONTACT / LET'S WORK TOGETHER -->
+    <section id="contact" class="py-16 border-t border-sand-dark/70 reveal">
+      <div class="bg-teal text-cream rounded-[2rem] p-8 sm:p-12 grid lg:grid-cols-12 gap-10 items-start relative overflow-hidden">
+        <div class="absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-amberwarm/20 blur-3xl pointer-events-none"></div>
+
+        <div class="lg:col-span-5 space-y-5 relative">
+          <p class="text-xs uppercase tracking-widest text-cream/70 font-semibold">Let's Collaborate</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium leading-tight">
+            Have a story to tell?<br />
+            <span class="italic text-[#F9C692]">Let's shoot it.</span>
+          </h2>
+          <p dir="rtl" class="font-arabic text-lg text-cream/90 leading-relaxed text-right lg:text-left">
+            عندك فكرة أو براند؟ خلينا نحجي تفاصيلها.
+          </p>
+
+          <div class="pt-3 space-y-2.5">
+            <a href="mailto:hello@mo-creative.example" class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-cream/10 hover:bg-cream/20 transition-colors text-sm">
+              <span class="text-amberwarm">✉</span>
+              <span>hello@mo-creative.example</span>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-cream/10 hover:bg-cream/20 transition-colors text-sm">
+              <span class="text-amberwarm">◎</span>
+              <span>Instagram • @mo.placeholder</span>
+            </a>
+            <a href="https://wa.me/9647700000000" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-cream/10 hover:bg-cream/20 transition-colors text-sm">
+              <span class="text-amberwarm">💬</span>
+              <span>WhatsApp • +964 770 000 0000</span>
+            </a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="lg:col-span-7 bg-cream text-ink rounded-3xl p-6 sm:p-8 space-y-4 relative shadow-lg">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="name" class="block text-xs font-semibold text-muted mb-1.5">Your Name</label>
+              <input id="name" type="text" required placeholder="e.g. Ali / سارة" class="w-full px-4 py-2.5 rounded-xl bg-sand/70 border border-sand-dark focus:outline-none focus:border-teal text-sm" />
+            </div>
+            <div>
+              <label for="projectType" class="block text-xs font-semibold text-muted mb-1.5">Project Type</label>
+              <select id="projectType" class="w-full px-4 py-2.5 rounded-xl bg-sand/70 border border-sand-dark focus:outline-none focus:border-teal text-sm">
+                <option value="Copywriting & Scriptwriting">Copywriting & Scriptwriting</option>
+                <option value="Cinematography & Reels">Cinematography & Reels</option>
+                <option value="Full Package (Script + Shoot + Edit)">Full Package (Script + Shoot + Edit)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="message" class="block text-xs font-semibold text-muted mb-1.5">Tell me about your project</label>
+            <textarea id="message" rows="4" required placeholder="Brand name, goal, timeline, or idea..." class="w-full px-4 py-2.5 rounded-xl bg-sand/70 border border-sand-dark focus:outline-none focus:border-teal text-sm resize-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-full bg-rust text-cream text-sm font-semibold hover:bg-rust-light transition-all shadow-sm">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted border-t border-sand-dark/60 mt-4">
+    <p>© <span id="year"></span> Mo (موو) — Baghdad, Iraq. Crafted with rhythm & intention.</p>
+    <p class="font-arabic">كاتب محتوى • مصور سينمائي • مونتير</p>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
+    <div class="bg-cream rounded-3xl max-w-xl w-full p-6 sm:p-8 border border-sand-dark shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <button id="close-modal" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-sand hover:bg-sand-dark text-ink flex items-center justify-center text-lg transition-colors">×</button>
+
+      <div id="modal-badge" class="inline-block px-3 py-1 rounded-full text-[11px] font-bold mb-3"></div>
+      <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-medium text-ink pr-8"></h3>
+      <p id="modal-arabic-title" dir="rtl" class="font-arabic text-sm font-bold text-teal mt-1 text-right"></p>
+
+      <p id="modal-desc" class="text-sm text-muted leading-relaxed mt-4"></p>
+
+      <!-- Sample Arabic Hook Box -->
+      <div class="mt-5 bg-sand rounded-2xl p-4 border-r-4 border-rust">
+        <p class="text-[11px] uppercase tracking-wider text-muted font-semibold mb-1.5">Sample Hook / Script Excerpt</p>
+        <p id="modal-hook" dir="rtl" class="font-arabic text-sm text-ink leading-relaxed"></p>
+      </div>
+
+      <div class="mt-5 grid sm:grid-cols-2 gap-4 text-xs">
+        <div class="bg-white/70 rounded-xl p-3.5 border border-sand-dark">
+          <p class="font-semibold text-ink mb-1">Role & Deliverables</p>
+          <p id="modal-deliverables" class="text-muted leading-relaxed"></p>
+        </div>
+        <div class="bg-white/70 rounded-xl p-3.5 border border-sand-dark">
+          <p class="font-semibold text-ink mb-1">Gear & Tools Used</p>
+          <p id="modal-tools" class="text-muted leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3.5 rounded-2xl bg-ink text-cream text-sm shadow-xl border border-cream/10">
+    Message received! Thank you — I'll get back to you soon.
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Portfolio projects data (heavily prioritizing Copywriting & Cinematography)
+    const projects = [
+      {
+        id: 'ibram',
+        client: 'Ibram Real Estate',
+        arabicName: 'إبرام العقارية — مدينة المستقبل، البدور، داماك',
+        title: 'Campaign Scripts & Cinematic Property Reels',
+        categories: ['copywriting', 'cinematography', 'editing'],
+        badgeText: 'Real Estate • Copy + Shoot',
+        badgeClass: 'bg-[#0D3251]/10 text-[#0D3251]',
+        accentBg: 'from-[#0D3251] to-[#1A4B75]',
+        summary: 'High-trust real estate storytelling and cinematic walkthrough Reels across Future City, Al-Budoor, and Damac.',
+        hook: '«المكان اللي تسكن بيه مو مجرد جدران... هو بداية التفاصيل اللي تشبهك.»',
+        deliverables: 'Campaign scripting, hook variations, on-site S-Log3 property shoots, and clean editorial Reels cuts.',
+        tools: 'Sony FX3 • GM 24-70mm • S-Log3 • Premiere Pro • DaVinci Resolve'
+      },
+      {
+        id: 'hattan',
+        client: 'Hattan Travel Agency',
+        arabicName: 'هتان للسفر والسياحة',
+        title: 'Storytelling Travel Scripts & Destination Reels',
+        categories: ['copywriting', 'cinematography'],
+        badgeText: 'Travel • Script + Shoot',
+        badgeClass: 'bg-teal-soft text-teal',
+        accentBg: 'from-[#2F636B] to-[#4A8A94]',
+        summary: 'Warm, wanderlust-driven scripts and atmospheric destination Reels crafted to turn scrollers into travelers.',
+        hook: '«أحياناً ما تحتاج إجازة طويلة... تحتاج مكان يغيّر إيقاع يومك.»',
+        deliverables: 'Emotional travel copywriting, voiceover scripts, visual shot lists, and vertical Reels direction.',
+        tools: 'Sony a7 IV • S-Log3 • Premiere Pro • DaVinci Resolve'
+      },
+      {
+        id: 'sifr',
+        client: 'Sifr Barbershop',
+        arabicName: 'صفر للحلاقة الرجالية',
+        title: 'Brand Identity Copy, TVC Script & Moody Reels',
+        categories: ['copywriting', 'cinematography', 'editing'],
+        badgeText: 'Grooming • TVC + Reels',
+        badgeClass: 'bg-rust-soft text-rust',
+        accentBg: 'from-[#9E5238] to-[#522719]',
+        summary: 'Sharp, masculine brand copy paired with moody, tactile S-Log3 cinematography focused on craft and atmosphere.',
+        hook: '«كل تفصيلة تنعاد من الصفر... حتى تطلع بأفضل صورة إلك.»',
+        deliverables: 'TVC commercial script, brand tone copy, moody macro/close-up shooting, and rhythmic sound-driven edit.',
+        tools: 'Sony FX3 • GM 24-70mm • After Effects • DaVinci Resolve'
+      },
+      {
+        id: 'wagon',
+        client: 'Wagon Agency',
+        arabicName: 'وكالة واكن الإبداعية',
+        title: 'Creative Direction & Campaign Production',
+        categories: ['copywriting', 'cinematography', 'editing'],
+        badgeText: 'Agency • Co-run',
+        badgeClass: 'bg-amberwarm/20 text-[#9A500A]',
+        accentBg: 'from-[#F29538] to-[#C86C1A]',
+        summary: 'End-to-end concept development, campaign scripting, and cinematic production for diverse local brands.',
+        hook: '«الفكرة الصح تختصر نص الطريق... والتنفيذ الصح يوصّلك للجمهور.»',
+        deliverables: 'Creative strategy, campaign copywriting, shoot supervision, and cohesive visual storytelling.',
+        tools: 'Sony FX3 & a7 IV • Premiere Pro • After Effects'
+      },
+      {
+        id: 'spanglish',
+        client: 'Spanglish',
+        arabicName: 'سبانكلش — صناعة محتوى تعليمي',
+        title: 'Educational Reels Strategy & Scripting',
+        categories: ['copywriting', 'cinematography'],
+        badgeText: 'Education • Strategy + Copy',
+        badgeClass: 'bg-[#A8201F]/10 text-[#A8201F]',
+        accentBg: 'from-[#A8201F] to-[#6E1211]',
+        summary: 'High-retention educational Reels designed to keep language learners engaged from the very first second.',
+        hook: '«أكبر غلطة تسويها من تتعلم لغة جديدة... مو القواعد، بل الطريقة اللي تحفظ بيها.»',
+        deliverables: 'Content pillars, fast-paced scriptwriting, on-camera framing, and retention-focused pacing.',
+        tools: 'Sony a7 IV • Premiere Pro • Sound Design'
+      },
+      {
+        id: 'creators',
+        client: 'Language & Lifestyle Creators',
+        arabicName: 'صفا يوسف • ايمان رضا • زهراء فراس',
+        title: 'High-Retention Hooks & Creator Reels Series',
+        categories: ['copywriting', 'editing'],
+        badgeText: 'Creators • Scripting + Edit',
+        badgeClass: 'bg-sand-dark/80 text-ink',
+        accentBg: 'from-[#1E293B] to-[#3B4C66]',
+        summary: 'Tailored hooks, natural scripting, and crisp vertical Reels editing for Spanish & Turkish language coaches and lifestyle content.',
+        hook: '«تعال نخلّي اللغة تطلع من لسانك بطبيعية... مو كأنك حافظها من كتاب.»',
+        deliverables: 'Creator-voice scripting, hook engineering, rhythmic cuts, and clean bilingual captions.',
+        tools: 'Premiere Pro • After Effects • DaVinci Resolve'
+      }
+    ];
+
+    const grid = document.getElementById('projects-grid');
+
+    function renderProjects(filter = 'all') {
+      const filtered = filter === 'all'
+        ? projects
+        : projects.filter(p => p.categories.includes(filter));
+
+      grid.innerHTML = filtered.map(p => `
+        <article data-id="${p.id}" class="project-card group cursor-pointer bg-sand rounded-3xl overflow-hidden border border-sand-dark hover:border-teal/40 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between shadow-sm">
+          <div>
+            <!-- Editorial Color Cover -->
+            <div class="h-44 bg-gradient-to-br ${p.accentBg} p-5 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-white/10"></div>
+              <span class="self-start text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-cream/90 text-ink">${p.client}</span>
+              <p dir="rtl" class="font-arabic text-base font-bold text-cream/95 leading-snug text-right">${p.arabicName}</p>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6">
+              <span class="inline-block text-[10px] font-bold px-2.5 py-1 rounded-full ${p.badgeClass} mb-3">${p.badgeText}</span>
+              <h3 class="font-serif text-xl font-medium text-ink group-hover:text-teal transition-colors leading-snug">${p.title}</h3>
+              <p class="text-xs sm:text-sm text-muted mt-2.5 leading-relaxed">${p.summary}</p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-5 pt-1 flex items-center justify-between text-xs font-semibold text-teal">
+            <span>View Details & Script</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </article>
+      `).join('');
+
+      // Attach click handlers for modal
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const item = projects.find(x => x.id === card.dataset.id);
+          if (item) openModal(item);
+        });
+      });
+    }
+
+    // Filter Tabs Logic
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-sand text-muted hover:text-ink border border-sand-dark transition-all';
+        });
+        btn.className = 'filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-ink text-cream transition-all';
+        renderProjects(btn.dataset.filter);
+      });
+    });
+
+    // Modal Logic
+    const modal = document.getElementById('project-modal');
+    const closeModalBtn = document.getElementById('close-modal');
+
+    function openModal(item) {
+      document.getElementById('modal-badge').textContent = item.badgeText;
+      document.getElementById('modal-badge').className = `inline-block px-3 py-1 rounded-full text-[11px] font-bold mb-3 ${item.badgeClass}`;
+      document.getElementById('modal-title').textContent = `${item.client} — ${item.title}`;
+      document.getElementById('modal-arabic-title').textContent = item.arabicName;
+      document.getElementById('modal-desc').textContent = item.summary;
+      document.getElementById('modal-hook').textContent = item.hook;
+      document.getElementById('modal-deliverables').textContent = item.deliverables;
+      document.getElementById('modal-tools').textContent = item.tools;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    closeModalBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    // Initial render
+    renderProjects('all');
+
+    // Interactive Mini Piano (Web Audio API — no external files)
+    let audioCtx = null;
+    document.querySelectorAll('.piano-key').forEach(key => {
+      key.addEventListener('click', () => {
+        try {
+          if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = parseFloat(key.dataset.note);
+          gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.9);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.9);
+        } catch (err) {
+          // Silently ignore if audio context is blocked
+        }
+      });
+    });
+
+    // Contact Form Toast
+    const contactForm = document.getElementById('contact-form');
+    const toast = document.getElementById('toast');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      contactForm.reset();
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    });
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
